@@ -2,7 +2,7 @@
     "song_id": "perfect_sample",
     "title": "Perfect",
     "artist": "Ed Sheeran",
-    "video_file": "perfect.mp3",
+    "audio_file": "perfect.mp3",
     "duration": 31.944,
     "words": [
       { "id": 0, "text": "I", "start": 2.836, "end": 3.024 },

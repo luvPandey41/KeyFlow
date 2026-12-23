@@ -1,46 +1,44 @@
+
 import { useState, useEffect } from 'react';
 import './App.css';
+import AudioPlayer from './components/AudioPlayer';
 
 function App() {
-
+  // Stores the song information loaded from JSON
   const [songData, setSongData] = useState(null);
 
-  useEffect(() => {
+  // Stores the current audio playback time in seconds
+  const [currentTime, setCurrentTime] = useState(0);
 
+  // Load the song data when the component first renders
+  useEffect(() => {
     async function loadSong() {
-      try {
-        const response = await fetch('/songs/perfect.json');
-    
-        if (!response.ok) {
-          throw new Error('Could not load JSON');
-        }
-    
-        const data = await response.json();
-    
-        console.log(data);
-    
-        setSongData(data);
-    
-      } catch (error) {
-        console.error(error);
-      }
+      const response = await fetch('/songs/perfect.json');
+      const data = await response.json();
+      setSongData(data);
     }
 
     loadSong();
-
   }, []);
+
+  // Find the word whose timestamps contain the current playback time
+  const activeWord = songData?.words.find(
+    (word) => currentTime >= word.start && currentTime < word.end
+  );
 
   return (
     <div className="container">
       <h1>AI Typing Game</h1>
-  
+
       {songData ? (
         <div>
-          {songData.words.map((word) => (
-            <span key={word.id}>
-              {word.text}{' '}
-            </span>
-          ))}
+          <AudioPlayer audioFile={`/songs/${songData.audio_file}`} onTimeUpdate={setCurrentTime}/>
+
+          <div className="lyrics">
+            {songData.words.map((word) => (
+              <span key={word.id} className={ activeWord?.id === word.id ? 'active-word' : ''}> {word.text}{' '} </span>
+            ))}
+          </div>
         </div>
       ) : (
         <p>Loading song...</p>
