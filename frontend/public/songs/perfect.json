@@ -10,7 +10,7 @@
       { "id": 2, "text": "a", "start": 3.489, "end": 3.650 },
       { "id": 3, "text": "love", "start": 3.683, "end": 4.100 },
       { "id": 4, "text": "for", "start": 6.070, "end": 6.945 },
-      { "id": 5, "text": "me", "start": 7.227, "end": 8.087 },
+      { "id": 5, "text": "me.", "start": 7.227, "end": 8.087 },
       { "id": 6, "text": "Darling,", "start": 10.392, "end": 11.010 },
       { "id": 7, "text": "just", "start": 11.024, "end": 11.305 },
       { "id": 8, "text": "dive", "start": 11.376, "end": 11.951 },
@@ -19,7 +19,7 @@
       { "id": 11, "text": "and", "start": 14.206, "end": 14.471 },
       { "id": 12, "text": "follow", "start": 14.512, "end": 14.832 },
       { "id": 13, "text": "my", "start": 14.877, "end": 15.090 },
-      { "id": 14, "text": "lead", "start": 15.179, "end": 15.909 },
+      { "id": 14, "text": "lead.", "start": 15.179, "end": 15.909 },
       { "id": 15, "text": "Well,", "start": 17.977, "end": 18.188 },
       { "id": 16, "text": "I", "start": 18.217, "end": 18.323 },
       { "id": 17, "text": "found", "start": 18.358, "end": 18.708 },
@@ -27,7 +27,7 @@
       { "id": 19, "text": "girl,", "start": 18.831, "end": 19.680 },
       { "id": 20, "text": "beautiful", "start": 21.590, "end": 23.342 },
       { "id": 21, "text": "and", "start": 23.351, "end": 23.372 },
-      { "id": 22, "text": "sweet", "start": 23.374, "end": 23.937 },
+      { "id": 22, "text": "sweet.", "start": 23.374, "end": 23.937 },
       { "id": 23, "text": "Oh,", "start": 25.529, "end": 25.595 },
       { "id": 24, "text": "I", "start": 25.606, "end": 25.734 },
       { "id": 25, "text": "never", "start": 25.876, "end": 26.415 },
@@ -38,6 +38,6 @@
       { "id": 30, "text": "someone", "start": 28.407, "end": 28.901 },
       { "id": 31, "text": "waitin'", "start": 29.300, "end": 29.749 },
       { "id": 32, "text": "for", "start": 29.833, "end": 30.233 },
-      { "id": 33, "text": "me", "start": 30.333, "end": 31.944 }
+      { "id": 33, "text": "me.", "start": 30.333, "end": 31.944 }
     ]
   }
