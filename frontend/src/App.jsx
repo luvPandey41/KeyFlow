@@ -38,7 +38,7 @@ function App() {
 
     return (
         <div className="container">
-            <h1>AI Typing Game</h1>
+            <h1>KeyFlow</h1>
 
             {songData ? (
                 <div className="game-area">

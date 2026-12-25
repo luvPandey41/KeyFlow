@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useRef, useEffect } from 'react';
 import TypingStats from './TypingStats';
 
 function TypingInput(props) {
@@ -11,6 +11,10 @@ function TypingInput(props) {
     const [totalCorrect, setTotalCorrect] = useState(0);
     const [totalIncorrect, setTotalIncorrect] = useState(0);
     const [totalExtra, setTotalExtra] = useState(0);
+
+    const inputRef = useRef(null);
+
+    useEffect(() => {inputRef.current.focus()}, []);
 
     const totalAttempts = totalCorrect + totalIncorrect + totalExtra;
     const accuracy = totalAttempts > 0 ? (100 * totalCorrect) / totalAttempts : 100;
@@ -62,7 +66,7 @@ function TypingInput(props) {
 
     return (
         <div className="typing-controls">
-            <input type="text" className="small-input" value={typedText} onChange={handleChange} placeholder="Click here and start typing..."/>
+            <input ref={inputRef} type="text" className="small-input" value={typedText} onChange={handleChange}/>    
             <TypingStats typedText={typedText} totalCorrect={totalCorrect} totalIncorrect={totalIncorrect} totalExtra={totalExtra} accuracy={accuracy}/>
         </div>
     );
