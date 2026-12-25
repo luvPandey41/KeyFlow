@@ -1,3 +1,4 @@
+
 import { useState, useRef, useEffect } from 'react';
 import TypingStats from './TypingStats';
 
@@ -8,33 +9,15 @@ function TypingInput(props) {
     const typedText = props.typedText;
     const setTypedText = props.setTypedText;
 
-    const [totalCorrect, setTotalCorrect] = useState(0);
-    const [totalIncorrect, setTotalIncorrect] = useState(0);
-    const [totalExtra, setTotalExtra] = useState(0);
-
     const inputRef = useRef(null);
 
-    useEffect(() => {inputRef.current.focus()}, []);
-
-    const totalAttempts = totalCorrect + totalIncorrect + totalExtra;
-    const accuracy = totalAttempts > 0 ? (100 * totalCorrect) / totalAttempts : 100;
+    useEffect(() => {inputRef.current?.focus();}, []);
 
     function handleChange(event) {
         const newText = event.target.value;
 
         if (newText.length < typedText.length) {
-            const removedChar = typedText[typedText.length - 1];
-            const removedExpected = expectedText[typedText.length - 1];
-
-            if (removedChar === removedExpected) {
-                setTotalCorrect(previous => previous - 1);
-            } else if (removedExpected == null) {
-                setTotalExtra(previous => previous - 1);
-            } else {
-                setTotalIncorrect(previous => previous - 1);
-            }
-
-            setTypedText(newText);
+            setTypedText(previous => previous.slice(0, -1));
             return;
         }
 
@@ -48,26 +31,38 @@ function TypingInput(props) {
 
         if (newChar === ' ') {
             onWordComplete();
-            setTypedText(newText);
-            setTotalIncorrect(previous => previous + missingCharacters);
+
+            setTypedText(previous => [...previous,
+                ...Array.from(
+                    { length: missingCharacters },
+                    (_, i) => ({
+                        char: expectedText[previous.length + i],
+                        status: 'skipped'
+                    })
+                ),
+                { char: ' ', status: 'space' }
+            ]);
+
             return;
         }
 
+        let status;
+
         if (typedText.length >= expectedText.length) {
-            setTotalExtra(previous => previous + 1);
+            status = 'extra';
         } else if (newChar === expectedChar) {
-            setTotalCorrect(previous => previous + 1);
+            status = 'correct';
         } else {
-            setTotalIncorrect(previous => previous + 1);
+            status = 'incorrect';
         }
 
-        setTypedText(newText);
+        setTypedText(previous => [...previous, { char: newChar, status }]);
     }
 
     return (
         <div className="typing-controls">
-            <input ref={inputRef} type="text" className="small-input" value={typedText} onChange={handleChange}/>    
-            <TypingStats typedText={typedText} totalCorrect={totalCorrect} totalIncorrect={totalIncorrect} totalExtra={totalExtra} accuracy={accuracy}/>
+            <input ref={inputRef} type="text" className="small-input" value={typedText.map(entry => entry.char).join('')} onChange={handleChange}/>
+            <TypingStats typedText={typedText} />
         </div>
     );
 }

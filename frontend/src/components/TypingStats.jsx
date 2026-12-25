@@ -1,15 +1,24 @@
-function TypingStats({typedText, totalCorrect, totalIncorrect, totalExtra, accuracy,}) {
+function TypingStats({ typedText }) {
+    const totalCorrect = typedText.filter(entry => entry.status === 'correct').length;
+
+    const totalIncorrect = typedText.filter(entry => entry.status === 'incorrect').length;
+
+    const totalSkipped = typedText.filter(entry => entry.status === 'skipped').length;
+
+    const totalAttempts = totalCorrect + totalIncorrect + totalSkipped;
+
+    const accuracy = totalAttempts > 0 ? (100 * totalCorrect) / totalAttempts : 100;
+
     const stats = [
         { label: 'Accuracy', value: `${accuracy.toFixed(1)}%` },
-        { label: 'Typed', value: typedText.length },
         { label: 'Correct', value: totalCorrect },
         { label: 'Incorrect', value: totalIncorrect },
-        { label: 'Extra', value: totalExtra },
+        { label: 'Skipped', value: totalSkipped },
     ];
 
     return (
         <div className="stats-large">
-            {stats.map((stat) => (
+            {stats.map(stat => (
                 <div key={stat.label} className="stat-item">
                     <span className="stat-label">{stat.label}</span>
                     <span className="stat-value">{stat.value}</span>

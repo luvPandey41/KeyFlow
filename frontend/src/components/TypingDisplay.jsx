@@ -1,8 +1,16 @@
-function getCharClass(index, char, typedText) {
+function getCharClass(index, typedText) {
     if (index >= typedText.length) {
         return 'char-upcoming';
     }
-    return typedText[index] === char ? 'char-correct' : 'char-incorrect';
+
+    const status = typedText[index].status;
+
+    //don't really wanna change the name because css names look awkward if I just return the status
+    if (status === 'correct') return 'char-correct';
+    if (status === 'incorrect') return 'char-incorrect';
+    if (status === 'skipped') return 'char-skipped';
+
+    return 'char-upcoming';
 }
 
 function TypingDisplay({ words, activeWordId, expectedText, typedText }) {
@@ -17,7 +25,7 @@ function TypingDisplay({ words, activeWordId, expectedText, typedText }) {
                     charIndex += 1;
 
                     return (
-                        <span key={currentIdx} className={`char ${getCharClass(currentIdx, char, typedText)}`}>
+                        <span key={currentIdx} className={`char ${getCharClass(currentIdx, typedText)}`}>
                             {char}
                         </span>
                     );
@@ -33,7 +41,7 @@ function TypingDisplay({ words, activeWordId, expectedText, typedText }) {
                     <span key={word.id} className={`word ${isActive ? 'active-word' : ''}`}>
                         {wordChars}
                         {hasSpaceAfter && (
-                            <span key={spaceIdx} className={`char char-space ${getCharClass(spaceIdx, ' ', typedText)}`}>
+                            <span key={spaceIdx} className={`char char-space ${getCharClass(spaceIdx, typedText)}`}>
                                 {' '}
                             </span>
                         )}

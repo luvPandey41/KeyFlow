@@ -112,6 +112,14 @@ button:active {
     border-radius: 3px;
 }
 
+.char-skipped {
+  color: #616e88;
+  text-decoration: underline;
+  text-decoration-color: #bf616a;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
 .typing-controls {
     width: 100%;
     display: flex;

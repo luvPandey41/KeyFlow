@@ -13,7 +13,7 @@ function App() {
     const [currentTime, setCurrentTime] = useState(0);
 
     // Stores everything the user has typed
-    const [typedText, setTypedText] = useState('');
+    const [typedText, setTypedText] = useState([]);
 
     // Load song data when the component first renders
     useEffect(() => {
