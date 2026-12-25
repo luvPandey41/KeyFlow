@@ -1,10 +1,9 @@
-
 import { useState, useEffect } from 'react';
 import './App.css';
 
 import AudioPlayer from './components/AudioPlayer';
-import TypingInput from './components/TypingInput';
 import TypingDisplay from './components/TypingDisplay';
+import TypingInput from './components/TypingInput';
 
 function App() {
     // Stores the song information loaded from JSON
@@ -28,39 +27,28 @@ function App() {
     }, []);
 
     // Construct the complete expected lyrics
-    const expectedText = songData ? songData.words.map(word => word.text).join(' ')  : '';
+    const words = songData ? songData.words : [];
+    const expectedText = words.map(word => word.text).join(' ');
 
     // Find the word currently being played
-    const activeWord = songData?.words.find(
-        word => currentTime >= word.start && currentTime < word.end
-    );
+    const activeWord = words.find(word => currentTime >= word.start && currentTime < word.end);
 
     // Called whenever the user types a space
-    function handleWordComplete() {
-        console.log('Word boundary reached!');
-    }
+    function handleWordComplete() {console.log('Word boundary reached!');}
 
     return (
         <div className="container">
             <h1>AI Typing Game</h1>
 
             {songData ? (
-                <div>
-                    <AudioPlayer audioFile = {`/songs/${songData.audio_file}`} onTimeUpdate = {setCurrentTime}
-                    />
+                <div className="game-area">
+                    <AudioPlayer audioFile = {`/songs/${songData.audio_file}`} onTimeUpdate = {setCurrentTime}/>
 
-                    {/* Lyrics highlighted according to audio playback */}
-                    <div className="lyrics">
-                        {songData.words.map(word => (
-                            <span key={word.id} className={ activeWord?.id === word.id ? 'active-word' : ''}> {word.text}{' '} </span>
-                        ))}
-                    </div>
+                    {/* Single central typing and lyric display */}
+                    <TypingDisplay words = {words} activeWordId = {activeWord?.id} expectedText = {expectedText} typedText = {typedText}/>
 
-                    {/* Character-by-character typing display */}
-                    <TypingDisplay expectedText={expectedText} typedText={typedText} />
-
-                    {/* Captures and scores the user's typing */}
-                    <TypingInput expectedText={expectedText} typedText={typedText} setTypedText={setTypedText} onWordComplete={handleWordComplete} />
+                    {/* Small input box and large stats below */}
+                    <TypingInput expectedText={expectedText} typedText={typedText} setTypedText={setTypedText} onWordComplete={handleWordComplete}/>
                 </div>
             ) : (
                 <p>Loading song...</p>
