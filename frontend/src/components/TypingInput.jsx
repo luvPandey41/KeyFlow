@@ -5,7 +5,8 @@ function TypingInput(props) {
     const expectedText = props.expectedText;
     const onWordComplete = props.onWordComplete;
 
-    const [typedText, setTypedText] = useState('');
+    const typedText = props.typedText;
+    const setTypedText = props.setTypedText;
 
     const [totalCorrect, setTotalCorrect] = useState(0);
     const [totalIncorrect, setTotalIncorrect] = useState(0);

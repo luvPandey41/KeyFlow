@@ -1,9 +1,9 @@
-
 function AudioPlayer({ audioFile, onTimeUpdate }) {
     return (
-      <audio controls src={audioFile} onTimeUpdate={(event) => { onTimeUpdate(event.currentTarget.currentTime) }}/>
+        <div className="audio-wrapper">
+            <audio controls src={audioFile} onTimeUpdate={(event) => {onTimeUpdate(event.currentTarget.currentTime); }}/>
+        </div>
     );
 }
-  
+
 export default AudioPlayer;
-  
