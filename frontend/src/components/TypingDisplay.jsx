@@ -27,6 +27,7 @@ function TypingDisplay({ words, activeWordId, expectedText, typedText }) {
                     return (
                         <span key={currentIdx} className={`char ${getCharClass(currentIdx, typedText)}`}>
                             {char}
+                            {currentIdx === typedText.length && ( <span className="cursor"></span>)}
                         </span>
                     );
                 });
@@ -43,6 +44,7 @@ function TypingDisplay({ words, activeWordId, expectedText, typedText }) {
                         {hasSpaceAfter && (
                             <span key={spaceIdx} className={`char char-space ${getCharClass(spaceIdx, typedText)}`}>
                                 {' '}
+                                {spaceIdx === typedText.length && (<span className="cursor"></span>)}
                             </span>
                         )}
                     </span>

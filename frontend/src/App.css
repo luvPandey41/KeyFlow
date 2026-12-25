@@ -177,3 +177,24 @@ button:active {
     color: #88c0d0;
     transition: color 0.2s ease;
 }
+.char {
+  position: relative;
+}
+
+.cursor {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 2px;
+  height: 1em;
+  background-color: #e2b714;
+  pointer-events: none;
+  animation: blink 1s step-end infinite;
+  z-index: 10;
+}
+
+@keyframes blink {
+  50% {
+      opacity: 0;
+  }
+}
