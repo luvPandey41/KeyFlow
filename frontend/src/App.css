@@ -6,118 +6,206 @@ html, body, #root {
     min-height: 100vh;
     width: 100%;
     margin: 0;
-    background-color: #2e3440;
-    color: #eceff4;
+    color: #f0f7ff;
     font-family: 'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    overflow-x: hidden;
+    background: #0d1526;
+}
+
+/* Animated deep-ocean liquid background */
+body {
+    position: relative;
+    background: 
+        radial-gradient(circle at 15% 20%, rgba(56, 189, 248, 0.35), transparent 45%),
+        radial-gradient(circle at 85% 30%, rgba(99, 102, 241, 0.32), transparent 50%),
+        radial-gradient(circle at 50% 85%, rgba(45, 212, 191, 0.28), transparent 55%),
+        #0b1120;
+    background-size: 160% 160%;
+    animation: liquidDrift 16s ease-in-out infinite alternate;
+}
+
+@keyframes liquidDrift {
+    0% {
+        background-position: 0% 0%;
+    }
+    50% {
+        background-position: 60% 40%;
+    }
+    100% {
+        background-position: 100% 100%;
+    }
 }
 
 .container {
     width: 100%;
-    max-width: 960px;
-    margin: 0 auto;
-    padding: 48px 24px 64px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: clamp(24px, 4vh, 48px) clamp(20px, 5vw, 72px);
     text-align: center;
 }
 
+/* Oversized liquid gradient title */
 h1 {
-    font-size: 52px;
-    font-weight: 700;
-    color: #88c0d0;
-    margin: 0 0 36px;
-    letter-spacing: -0.5px;
-    line-height: 1.15;
+    font-size: clamp(4rem, 11vw, 9rem);
+    font-weight: 800;
+    margin: 0 0 clamp(24px, 4vh, 48px);
+    letter-spacing: -0.04em;
+    line-height: 1;
+    background: linear-gradient(120deg, #e0f2fe 0%, #38bdf8 30%, #818cf8 65%, #2dd4bf 100%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 12px 32px rgba(56, 189, 248, 0.3));
+    animation: shimmerText 8s linear infinite;
+}
+
+@keyframes shimmerText {
+    to {
+        background-position: 200% center;
+    }
 }
 
 p {
-    font-size: 18px;
+    font-size: clamp(1.2rem, 2.5vw, 1.8rem);
     margin: 0;
+    color: rgba(240, 247, 255, 0.75);
 }
 
+/* Liquid glass Reset button */
 button {
-    padding: 10px 20px;
-    border: none;
-    border-radius: 8px;
-    background-color: #88c0d0;
-    color: #2e3440;
-    font-size: 15px;
+    padding: 16px 42px;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 999px;
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.35), rgba(99, 102, 241, 0.28));
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    color: #f0f7ff;
+    font-size: clamp(1rem, 1.5vw, 1.25rem);
     font-weight: 600;
+    letter-spacing: 0.05em;
     cursor: pointer;
-    transition: background-color 0.2s ease, transform 0.15s ease;
+    box-shadow: 
+        0 8px 32px rgba(0, 0, 0, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.4);
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), 
+                box-shadow 0.25s ease, 
+                background 0.25s ease;
 }
 
 button:hover {
-    background-color: #81a1c1;
+    transform: translateY(-3px) scale(1.03);
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.5), rgba(99, 102, 241, 0.42));
+    box-shadow: 
+        0 14px 40px rgba(56, 189, 248, 0.35),
+        inset 0 1px 0 rgba(255, 255, 255, 0.6);
 }
 
 button:active {
-    transform: scale(0.98);
+    transform: translateY(0) scale(0.97);
 }
 
+/* Full-width fluid game container */
 .game-area {
     width: 100%;
+    max-width: 1600px;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 28px;
+    justify-content: center;
+    gap: clamp(28px, 4.5vh, 52px);
+}
+
+/* Glass audio bar wrapper */
+.audio-bar {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+    opacity: 0;
+    pointer-events: none;
 }
 
 .audio-bar audio {
-    width: 340px;
+    width: clamp(280px, 40vw, 480px);
     max-width: 100%;
     opacity: 0.9;
-    border-radius: 8px;
+    border-radius: 999px;
+    display: block;
 }
 
+/* Oversized, centered, liquid-glass typing stage */
 .monkey-display {
     width: 100%;
-    text-align: left;
-    font-size: 30px;
-    line-height: 1.75;
+    text-align: center;
+    font-size: clamp(2.25rem, 4.5vw, 4.25rem);
+    line-height: 1.65;
     letter-spacing: 0.4px;
-    padding: 12px 8px;
+    padding: clamp(16px, 3vh, 32px) clamp(24px, 4vw, 56px);
+    background: transparent;
+    border: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    box-shadow: none;
     user-select: none;
 }
 
 .word {
-    border-radius: 6px;
-    transition: background-color 0.2s ease, border-color 0.2s ease;
+    display: inline-block;
+    padding: 0.05em 0.16em;
+    border-radius: 18px;
+    transition: background 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
 }
 
 .active-word {
-    background-color: rgba(136, 192, 208, 0.14);
-    border-bottom: 2px solid #88c0d0;
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.25), rgba(45, 212, 191, 0.18));
+    box-shadow: 
+        0 0 28px rgba(56, 189, 248, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.35);
 }
 
 .char {
-    transition: color 0.18s ease, background-color 0.18s ease;
+    position: relative;
+    transition: color 0.18s ease, text-shadow 0.18s ease, background-color 0.18s ease;
 }
 
 .char-upcoming {
-    color: #616e88;
+    color: rgba(226, 232, 240, 0.34);
 }
 
 .char-correct {
-    color: #eceff4;
+    color: #f8fafc;
+    text-shadow: 0 0 18px rgba(56, 189, 248, 0.55);
 }
 
 .char-incorrect {
-    color: #bf616a;
+    color: #fda4af;
     text-decoration: underline;
-    text-decoration-thickness: 2px;
-    text-underline-offset: 4px;
+    text-decoration-color: #fb7185;
+    text-decoration-thickness: 4px;
+    text-underline-offset: 8px;
+    text-shadow: 0 0 16px rgba(251, 113, 133, 0.5);
+}
+
+.char-space {
+    display: inline-block;
+    min-width: 0.45em;
 }
 
 .char-space.char-incorrect {
-    background-color: rgba(191, 97, 106, 0.28);
-    border-radius: 3px;
+    background-color: rgba(251, 113, 133, 0.35);
+    border-radius: 10px;
 }
 
 .char-skipped {
-  color: #616e88;
-  text-decoration: underline;
-  text-decoration-color: #bf616a;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 4px;
+    color: rgba(226, 232, 240, 0.35);
+    text-decoration: underline;
+    text-decoration-color: rgba(251, 113, 133, 0.7);
+    text-decoration-thickness: 4px;
+    text-underline-offset: 8px;
 }
 
 .typing-controls {
@@ -125,76 +213,78 @@ button:active {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 32px;
+    gap: 28px;
 }
 
 .small-input {
-  position: absolute;
-  opacity: 0;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  border: none;
-  pointer-events: none;
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    border: none;
+    pointer-events: none;
 }
 
-.small-input:hover {
-    border-color: #81a1c1;
-}
-
-.small-input:focus {
-    border-color: #88c0d0;
-    background-color: #434c5e;
-}
-
+/* Floating liquid stat pills */
 .stats-large {
     width: 100%;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 28px 44px;
-    padding-top: 8px;
+    gap: clamp(16px, 2.5vw, 32px);
 }
 
 .stat-item {
+    min-width: clamp(130px, 14vw, 200px);
+    padding: 18px 28px;
+    border-radius: 28px;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 4px;
+    gap: 6px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
 }
 
 .stat-label {
-    font-size: 14px;
+    font-size: clamp(0.75rem, 1vw, 0.95rem);
     text-transform: uppercase;
-    letter-spacing: 1px;
-    color: #616e88;
+    letter-spacing: 0.14em;
+    color: rgba(226, 232, 240, 0.6);
 }
 
 .stat-value {
-    font-size: 40px;
+    font-size: clamp(2rem, 3.8vw, 3.4rem);
     font-weight: 700;
-    line-height: 1.1;
-    color: #88c0d0;
-    transition: color 0.2s ease;
-}
-.char {
-  position: relative;
+    line-height: 1.05;
+    color: #7dd3fc;
+    text-shadow: 0 0 24px rgba(56, 189, 248, 0.35);
 }
 
+/* Glowing liquid cursor */
 .cursor {
-  position: absolute;
-  left: 0;
-  top: 0;
-  width: 2px;
-  height: 1em;
-  background-color: #e2b714;
-  pointer-events: none;
-  animation: blink 1s step-end infinite;
-  z-index: 10;
+    position: absolute;
+    left: -2px;
+    top: 8%;
+    width: 4px;
+    height: 84%;
+    border-radius: 999px;
+    background: linear-gradient(180deg, #67e8f9, #818cf8);
+    box-shadow: 0 0 16px rgba(103, 232, 249, 0.9);
+    pointer-events: none;
+    animation: blink 1s ease-in-out infinite;
+    z-index: 10;
 }
 
 @keyframes blink {
-  50% {
-      opacity: 0;
-  }
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.15;
+    }
 }
