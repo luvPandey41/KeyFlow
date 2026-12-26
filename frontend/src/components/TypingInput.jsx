@@ -11,7 +11,8 @@ function TypingInput(props) {
 
     const inputRef = useRef(null);
 
-    useEffect(() => {inputRef.current?.focus();}, []);
+    //no dependency array works best so repeated focus issues aren't ran into. 
+    useEffect(() => {inputRef.current?.focus();});
 
     function handleChange(event) {
         const newText = event.target.value;

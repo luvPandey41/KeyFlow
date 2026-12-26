@@ -36,19 +36,61 @@ function App() {
     // Called whenever the user types a space
     function handleWordComplete() {console.log('Word boundary reached!');}
 
+    const sentences = [];
+
+    words.forEach(word => {
+        const id = word.sentence_id;
+
+        if (!sentences[id]) {
+            sentences[id] = [];
+        }
+
+        sentences[id].push(word);
+    });
+
+    const sentenceStartIndices = [];
+    let characterCount = 0;
+
+    sentences.forEach((sentence, index) => {
+        sentenceStartIndices.push(characterCount);
+
+        characterCount += sentence
+            .map(word => word.text)
+            .join(' ').length;
+
+        if (index < sentences.length - 1) {
+            characterCount++; // Space between sentences
+        }
+    });
+
+    const currentSentenceIndex = sentenceStartIndices.reduce(
+        (current, start, index) =>
+            typedText.length >= start ? index : current,
+        0
+    );
+
+    const currentSentence = sentences[currentSentenceIndex] || [];
+    const sentenceStart = sentenceStartIndices[currentSentenceIndex] ?? 0;
+
+    function resetGame() {
+      setTypedText([]);
+      setCurrentTime(0);
+    }
+
     return (
         <div className="container">
             <h1>KeyFlow</h1>
 
             {songData ? (
                 <div className="game-area">
-                    <AudioPlayer audioFile = {`/songs/${songData.audio_file}`} onTimeUpdate = {setCurrentTime}/>
+                    <AudioPlayer audioFile={`/songs/${songData.audio_file}`} words={words} typedText={typedText} onTimeUpdate={setCurrentTime}/>
 
-                    {/* Single central typing and lyric display */}
-                    <TypingDisplay words = {words} activeWordId = {activeWord?.id} expectedText = {expectedText} typedText = {typedText}/>
+                    <TypingDisplay words = {currentSentence} activeWordId = {activeWord?.id} expectedText = {expectedText} typedText = {typedText} startIndex ={sentenceStart}/>
+                    
+                    <TypingInput expectedText = {expectedText} typedText={typedText} setTypedText={setTypedText} onWordComplete={handleWordComplete}/>
 
-                    {/* Small input box and large stats below */}
-                    <TypingInput expectedText={expectedText} typedText={typedText} setTypedText={setTypedText} onWordComplete={handleWordComplete}/>
+                    <button onClick = {resetGame}>Reset</button>
+                
                 </div>
             ) : (
                 <p>Loading song...</p>
@@ -56,5 +98,6 @@ function App() {
         </div>
     );
 }
+
 
 export default App;

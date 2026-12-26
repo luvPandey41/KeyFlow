@@ -13,8 +13,8 @@ function getCharClass(index, typedText) {
     return 'char-upcoming';
 }
 
-function TypingDisplay({ words, activeWordId, expectedText, typedText }) {
-    let charIndex = 0;
+function TypingDisplay({ words, activeWordId, typedText, startIndex }) {
+    let charIndex = startIndex;
 
     return (
         <div className="monkey-display">
@@ -39,8 +39,10 @@ function TypingDisplay({ words, activeWordId, expectedText, typedText }) {
                 }
 
                 return (
-                    <span key={word.id} className={`word ${isActive ? 'active-word' : ''}`}>
-                        {wordChars}
+                    <span key={word.id}>
+                        <span className={`word ${isActive ? 'active-word' : ''}`}>
+                            {wordChars}
+                        </span>
                         {hasSpaceAfter && (
                             <span key={spaceIdx} className={`char char-space ${getCharClass(spaceIdx, typedText)}`}>
                                 {' '}
