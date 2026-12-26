@@ -4,7 +4,6 @@ import TypingStats from './TypingStats';
 
 function TypingInput(props) {
     const expectedText = props.expectedText;
-    const onWordComplete = props.onWordComplete;
 
     const typedText = props.typedText;
     const setTypedText = props.setTypedText;
@@ -31,8 +30,6 @@ function TypingInput(props) {
         const missingCharacters = Math.max(0, wordEnd - typedText.length);
 
         if (newChar === ' ') {
-            onWordComplete();
-
             setTypedText(previous => [...previous,
                 ...Array.from(
                     { length: missingCharacters },
