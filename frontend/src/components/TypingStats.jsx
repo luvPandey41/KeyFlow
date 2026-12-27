@@ -1,4 +1,4 @@
-function TypingStats({ typedText }) {
+function TypingStats({ typedText, wpm, songwpm }) {
     const totalCorrect = typedText.filter(entry => entry.status === 'correct').length;
 
     const totalIncorrect = typedText.filter(entry => entry.status === 'incorrect').length;
@@ -14,6 +14,8 @@ function TypingStats({ typedText }) {
         { label: 'Correct', value: totalCorrect },
         { label: 'Incorrect', value: totalIncorrect },
         { label: 'Skipped', value: totalSkipped },
+        { label: 'WPM', value: wpm },
+        { label: 'Song WPM', value: songwpm },
     ];
 
     return (

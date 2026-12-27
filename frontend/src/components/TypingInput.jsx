@@ -1,6 +1,5 @@
 
 import { useState, useRef, useEffect } from 'react';
-import TypingStats from './TypingStats';
 
 function TypingInput(props) {
     const expectedText = props.expectedText;
@@ -60,7 +59,6 @@ function TypingInput(props) {
     return (
         <div className="typing-controls">
             <input ref={inputRef} type="text" className="small-input" value={typedText.map(entry => entry.char).join('')} onChange={handleChange}/>
-            <TypingStats typedText={typedText} />
         </div>
     );
 }
