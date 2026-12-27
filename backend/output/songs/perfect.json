@@ -1,0 +1,1409 @@
+{
+  "song_id": "perfect_sample",
+  "title": "Perfect",
+  "artist": "Ed Sheeran",
+  "audio_file": "perfect.mp3",
+  "duration": 263.4,
+  "words": [
+    {
+      "id": 0,
+      "text": "I",
+      "start": 2.955,
+      "end": 3.075,
+      "sentence_id": 0
+    },
+    {
+      "id": 1,
+      "text": "found",
+      "start": 3.155,
+      "end": 3.456,
+      "sentence_id": 0
+    },
+    {
+      "id": 2,
+      "text": "a",
+      "start": 3.536,
+      "end": 3.576,
+      "sentence_id": 0
+    },
+    {
+      "id": 3,
+      "text": "love",
+      "start": 3.636,
+      "end": 4.176,
+      "sentence_id": 0
+    },
+    {
+      "id": 4,
+      "text": "for",
+      "start": 6.038,
+      "end": 7.039,
+      "sentence_id": 0
+    },
+    {
+      "id": 5,
+      "text": "me,",
+      "start": 7.179,
+      "end": 8.1,
+      "sentence_id": 0
+    },
+    {
+      "id": 6,
+      "text": "Darling.",
+      "start": 10.402,
+      "end": 10.982,
+      "sentence_id": 1
+    },
+    {
+      "id": 7,
+      "text": "just",
+      "start": 11.062,
+      "end": 11.303,
+      "sentence_id": 2
+    },
+    {
+      "id": 8,
+      "text": "dive",
+      "start": 11.363,
+      "end": 11.923,
+      "sentence_id": 2
+    },
+    {
+      "id": 9,
+      "text": "right",
+      "start": 12.003,
+      "end": 12.343,
+      "sentence_id": 2
+    },
+    {
+      "id": 10,
+      "text": "in,",
+      "start": 12.484,
+      "end": 12.624,
+      "sentence_id": 2
+    },
+    {
+      "id": 11,
+      "text": "Follow",
+      "start": 14.185,
+      "end": 14.726,
+      "sentence_id": 3
+    },
+    {
+      "id": 12,
+      "text": "my",
+      "start": 14.806,
+      "end": 15.126,
+      "sentence_id": 3
+    },
+    {
+      "id": 13,
+      "text": "lead.",
+      "start": 15.146,
+      "end": 15.826,
+      "sentence_id": 3
+    },
+    {
+      "id": 14,
+      "text": "I",
+      "start": 18.149,
+      "end": 18.269,
+      "sentence_id": 4
+    },
+    {
+      "id": 15,
+      "text": "found",
+      "start": 18.349,
+      "end": 18.729,
+      "sentence_id": 4
+    },
+    {
+      "id": 16,
+      "text": "a",
+      "start": 18.749,
+      "end": 18.769,
+      "sentence_id": 4
+    },
+    {
+      "id": 17,
+      "text": "girl,",
+      "start": 18.829,
+      "end": 19.81,
+      "sentence_id": 4
+    },
+    {
+      "id": 18,
+      "text": "Beautiful",
+      "start": 21.772,
+      "end": 22.973,
+      "sentence_id": 5
+    },
+    {
+      "id": 19,
+      "text": "and",
+      "start": 23.193,
+      "end": 23.433,
+      "sentence_id": 5
+    },
+    {
+      "id": 20,
+      "text": "sweet.",
+      "start": 23.553,
+      "end": 23.874,
+      "sentence_id": 5
+    },
+    {
+      "id": 21,
+      "text": "I",
+      "start": 25.662,
+      "end": 25.762,
+      "sentence_id": 6
+    },
+    {
+      "id": 22,
+      "text": "never",
+      "start": 25.842,
+      "end": 26.303,
+      "sentence_id": 6
+    },
+    {
+      "id": 23,
+      "text": "knew",
+      "start": 26.443,
+      "end": 26.823,
+      "sentence_id": 6
+    },
+    {
+      "id": 24,
+      "text": "you",
+      "start": 27.123,
+      "end": 27.344,
+      "sentence_id": 6
+    },
+    {
+      "id": 25,
+      "text": "were",
+      "start": 27.444,
+      "end": 28.084,
+      "sentence_id": 6
+    },
+    {
+      "id": 26,
+      "text": "the",
+      "start": 28.104,
+      "end": 28.164,
+      "sentence_id": 6
+    },
+    {
+      "id": 27,
+      "text": "someone",
+      "start": 28.345,
+      "end": 28.925,
+      "sentence_id": 6
+    },
+    {
+      "id": 28,
+      "text": "waiting",
+      "start": 29.345,
+      "end": 29.866,
+      "sentence_id": 6
+    },
+    {
+      "id": 29,
+      "text": "for",
+      "start": 29.926,
+      "end": 30.286,
+      "sentence_id": 6
+    },
+    {
+      "id": 30,
+      "text": "me,",
+      "start": 30.306,
+      "end": 30.486,
+      "sentence_id": 6
+    },
+    {
+      "id": 31,
+      "text": "Cause",
+      "start": 31.968,
+      "end": 32.108,
+      "sentence_id": 7
+    },
+    {
+      "id": 32,
+      "text": "we",
+      "start": 32.208,
+      "end": 32.448,
+      "sentence_id": 7
+    },
+    {
+      "id": 33,
+      "text": "were",
+      "start": 32.528,
+      "end": 32.788,
+      "sentence_id": 7
+    },
+    {
+      "id": 34,
+      "text": "just",
+      "start": 32.848,
+      "end": 33.089,
+      "sentence_id": 7
+    },
+    {
+      "id": 35,
+      "text": "kids",
+      "start": 33.149,
+      "end": 33.489,
+      "sentence_id": 7
+    },
+    {
+      "id": 36,
+      "text": "when",
+      "start": 33.549,
+      "end": 33.729,
+      "sentence_id": 7
+    },
+    {
+      "id": 37,
+      "text": "we",
+      "start": 33.809,
+      "end": 33.949,
+      "sentence_id": 7
+    },
+    {
+      "id": 38,
+      "text": "fell",
+      "start": 34.049,
+      "end": 34.95,
+      "sentence_id": 7
+    },
+    {
+      "id": 39,
+      "text": "in",
+      "start": 35.451,
+      "end": 35.911,
+      "sentence_id": 7
+    },
+    {
+      "id": 40,
+      "text": "love,",
+      "start": 35.991,
+      "end": 36.351,
+      "sentence_id": 7
+    },
+    {
+      "id": 41,
+      "text": "Not",
+      "start": 36.972,
+      "end": 37.212,
+      "sentence_id": 8
+    },
+    {
+      "id": 42,
+      "text": "knowing",
+      "start": 37.272,
+      "end": 37.833,
+      "sentence_id": 8
+    },
+    {
+      "id": 43,
+      "text": "what",
+      "start": 37.933,
+      "end": 39.594,
+      "sentence_id": 8
+    },
+    {
+      "id": 44,
+      "text": "it",
+      "start": 39.614,
+      "end": 39.654,
+      "sentence_id": 8
+    },
+    {
+      "id": 45,
+      "text": "was.",
+      "start": 39.815,
+      "end": 40.215,
+      "sentence_id": 8
+    },
+    {
+      "id": 46,
+      "text": "I",
+      "start": 40.875,
+      "end": 41.016,
+      "sentence_id": 9
+    },
+    {
+      "id": 47,
+      "text": "will",
+      "start": 41.076,
+      "end": 41.376,
+      "sentence_id": 9
+    },
+    {
+      "id": 48,
+      "text": "not",
+      "start": 41.396,
+      "end": 41.596,
+      "sentence_id": 9
+    },
+    {
+      "id": 49,
+      "text": "give",
+      "start": 41.696,
+      "end": 42.517,
+      "sentence_id": 9
+    },
+    {
+      "id": 50,
+      "text": "you",
+      "start": 42.637,
+      "end": 43.478,
+      "sentence_id": 9
+    },
+    {
+      "id": 51,
+      "text": "up",
+      "start": 43.878,
+      "end": 44.058,
+      "sentence_id": 9
+    },
+    {
+      "id": 52,
+      "text": "this",
+      "start": 44.519,
+      "end": 44.679,
+      "sentence_id": 9
+    },
+    {
+      "id": 53,
+      "text": "time,",
+      "start": 44.699,
+      "end": 44.919,
+      "sentence_id": 9
+    },
+    {
+      "id": 54,
+      "text": "Darling,",
+      "start": 48.294,
+      "end": 48.915,
+      "sentence_id": 10
+    },
+    {
+      "id": 55,
+      "text": "just",
+      "start": 48.955,
+      "end": 49.115,
+      "sentence_id": 10
+    },
+    {
+      "id": 56,
+      "text": "kiss",
+      "start": 49.215,
+      "end": 49.975,
+      "sentence_id": 10
+    },
+    {
+      "id": 57,
+      "text": "me",
+      "start": 50.195,
+      "end": 50.775,
+      "sentence_id": 10
+    },
+    {
+      "id": 58,
+      "text": "slow.",
+      "start": 50.895,
+      "end": 51.395,
+      "sentence_id": 10
+    },
+    {
+      "id": 59,
+      "text": "Your",
+      "start": 52.055,
+      "end": 52.355,
+      "sentence_id": 11
+    },
+    {
+      "id": 60,
+      "text": "heart",
+      "start": 52.415,
+      "end": 52.776,
+      "sentence_id": 11
+    },
+    {
+      "id": 61,
+      "text": "is",
+      "start": 52.836,
+      "end": 52.996,
+      "sentence_id": 11
+    },
+    {
+      "id": 62,
+      "text": "all",
+      "start": 53.876,
+      "end": 54.016,
+      "sentence_id": 11
+    },
+    {
+      "id": 63,
+      "text": "I",
+      "start": 54.716,
+      "end": 54.876,
+      "sentence_id": 11
+    },
+    {
+      "id": 64,
+      "text": "own",
+      "start": 55.036,
+      "end": 55.216,
+      "sentence_id": 11
+    },
+    {
+      "id": 65,
+      "text": "And",
+      "start": 56.036,
+      "end": 56.216,
+      "sentence_id": 12
+    },
+    {
+      "id": 66,
+      "text": "in",
+      "start": 56.337,
+      "end": 56.457,
+      "sentence_id": 12
+    },
+    {
+      "id": 67,
+      "text": "your",
+      "start": 56.557,
+      "end": 56.817,
+      "sentence_id": 12
+    },
+    {
+      "id": 68,
+      "text": "eyes,",
+      "start": 57.477,
+      "end": 57.717,
+      "sentence_id": 12
+    },
+    {
+      "id": 69,
+      "text": "you're",
+      "start": 57.757,
+      "end": 58.517,
+      "sentence_id": 12
+    },
+    {
+      "id": 70,
+      "text": "holding",
+      "start": 58.737,
+      "end": 59.877,
+      "sentence_id": 12
+    },
+    {
+      "id": 71,
+      "text": "mine,",
+      "start": 59.977,
+      "end": 61.318,
+      "sentence_id": 12
+    },
+    {
+      "id": 72,
+      "text": "Baby,",
+      "start": 62.518,
+      "end": 64.239,
+      "sentence_id": 13
+    },
+    {
+      "id": 73,
+      "text": "I'm",
+      "start": 64.519,
+      "end": 66.059,
+      "sentence_id": 13
+    },
+    {
+      "id": 74,
+      "text": "dancing",
+      "start": 66.299,
+      "end": 67.159,
+      "sentence_id": 13
+    },
+    {
+      "id": 75,
+      "text": "in",
+      "start": 67.62,
+      "end": 67.84,
+      "sentence_id": 13
+    },
+    {
+      "id": 76,
+      "text": "the",
+      "start": 67.88,
+      "end": 68.1,
+      "sentence_id": 13
+    },
+    {
+      "id": 77,
+      "text": "dark",
+      "start": 68.16,
+      "end": 68.6,
+      "sentence_id": 13
+    },
+    {
+      "id": 78,
+      "text": "With",
+      "start": 69.78,
+      "end": 69.96,
+      "sentence_id": 14
+    },
+    {
+      "id": 79,
+      "text": "you",
+      "start": 70.08,
+      "end": 70.68,
+      "sentence_id": 14
+    },
+    {
+      "id": 80,
+      "text": "between",
+      "start": 70.72,
+      "end": 71.621,
+      "sentence_id": 14
+    },
+    {
+      "id": 81,
+      "text": "my",
+      "start": 71.681,
+      "end": 72.001,
+      "sentence_id": 14
+    },
+    {
+      "id": 82,
+      "text": "arms,",
+      "start": 72.301,
+      "end": 73.321,
+      "sentence_id": 14
+    },
+    {
+      "id": 83,
+      "text": "Barefoot",
+      "start": 73.881,
+      "end": 74.881,
+      "sentence_id": 15
+    },
+    {
+      "id": 84,
+      "text": "on",
+      "start": 75.182,
+      "end": 75.422,
+      "sentence_id": 15
+    },
+    {
+      "id": 85,
+      "text": "the",
+      "start": 75.482,
+      "end": 75.642,
+      "sentence_id": 15
+    },
+    {
+      "id": 86,
+      "text": "grass,",
+      "start": 75.762,
+      "end": 76.482,
+      "sentence_id": 15
+    },
+    {
+      "id": 87,
+      "text": "Listenin'",
+      "start": 77.9,
+      "end": 78.48,
+      "sentence_id": 16
+    },
+    {
+      "id": 88,
+      "text": "to",
+      "start": 78.56,
+      "end": 79.021,
+      "sentence_id": 16
+    },
+    {
+      "id": 89,
+      "text": "our",
+      "start": 79.281,
+      "end": 79.461,
+      "sentence_id": 16
+    },
+    {
+      "id": 90,
+      "text": "favorite",
+      "start": 79.541,
+      "end": 80.041,
+      "sentence_id": 16
+    },
+    {
+      "id": 91,
+      "text": "song.",
+      "start": 80.141,
+      "end": 80.762,
+      "sentence_id": 16
+    },
+    {
+      "id": 92,
+      "text": "When",
+      "start": 80.822,
+      "end": 81.082,
+      "sentence_id": 17
+    },
+    {
+      "id": 93,
+      "text": "you",
+      "start": 81.122,
+      "end": 81.322,
+      "sentence_id": 17
+    },
+    {
+      "id": 94,
+      "text": "said",
+      "start": 81.382,
+      "end": 81.942,
+      "sentence_id": 17
+    },
+    {
+      "id": 95,
+      "text": "you",
+      "start": 82.002,
+      "end": 82.383,
+      "sentence_id": 17
+    },
+    {
+      "id": 96,
+      "text": "looked",
+      "start": 82.443,
+      "end": 82.923,
+      "sentence_id": 17
+    },
+    {
+      "id": 97,
+      "text": "a",
+      "start": 83.123,
+      "end": 83.283,
+      "sentence_id": 17
+    },
+    {
+      "id": 98,
+      "text": "mess,",
+      "start": 83.363,
+      "end": 83.883,
+      "sentence_id": 17
+    },
+    {
+      "id": 99,
+      "text": "I",
+      "start": 84.404,
+      "end": 84.564,
+      "sentence_id": 17
+    },
+    {
+      "id": 100,
+      "text": "whispered",
+      "start": 84.624,
+      "end": 85.224,
+      "sentence_id": 17
+    },
+    {
+      "id": 101,
+      "text": "underneath",
+      "start": 85.524,
+      "end": 86.725,
+      "sentence_id": 17
+    },
+    {
+      "id": 102,
+      "text": "my",
+      "start": 86.825,
+      "end": 87.045,
+      "sentence_id": 17
+    },
+    {
+      "id": 103,
+      "text": "breath",
+      "start": 87.125,
+      "end": 87.706,
+      "sentence_id": 17
+    },
+    {
+      "id": 104,
+      "text": "that",
+      "start": 88.026,
+      "end": 88.266,
+      "sentence_id": 17
+    },
+    {
+      "id": 105,
+      "text": "you",
+      "start": 88.286,
+      "end": 88.526,
+      "sentence_id": 17
+    },
+    {
+      "id": 106,
+      "text": "heard",
+      "start": 89.046,
+      "end": 89.947,
+      "sentence_id": 17
+    },
+    {
+      "id": 107,
+      "text": "it.",
+      "start": 90.047,
+      "end": 90.207,
+      "sentence_id": 17
+    },
+    {
+      "id": 108,
+      "text": "Darling,",
+      "start": 90.647,
+      "end": 91.008,
+      "sentence_id": 18
+    },
+    {
+      "id": 109,
+      "text": "you",
+      "start": 91.068,
+      "end": 91.808,
+      "sentence_id": 18
+    },
+    {
+      "id": 110,
+      "text": "look",
+      "start": 91.908,
+      "end": 92.688,
+      "sentence_id": 18
+    },
+    {
+      "id": 111,
+      "text": "perfect",
+      "start": 92.829,
+      "end": 94.369,
+      "sentence_id": 18
+    },
+    {
+      "id": 112,
+      "text": "tonight.",
+      "start": 94.389,
+      "end": 100.733,
+      "sentence_id": 18
+    },
+    {
+      "id": 113,
+      "text": "Well,",
+      "start": 101.213,
+      "end": 101.393,
+      "sentence_id": 19
+    },
+    {
+      "id": 114,
+      "text": "I",
+      "start": 101.433,
+      "end": 101.554,
+      "sentence_id": 19
+    },
+    {
+      "id": 115,
+      "text": "found",
+      "start": 101.634,
+      "end": 102.014,
+      "sentence_id": 19
+    },
+    {
+      "id": 116,
+      "text": "a",
+      "start": 102.094,
+      "end": 102.194,
+      "sentence_id": 19
+    },
+    {
+      "id": 117,
+      "text": "woman",
+      "start": 102.314,
+      "end": 103.194,
+      "sentence_id": 19
+    },
+    {
+      "id": 118,
+      "text": "stronger",
+      "start": 104.935,
+      "end": 105.776,
+      "sentence_id": 19
+    },
+    {
+      "id": 119,
+      "text": "than",
+      "start": 105.816,
+      "end": 105.936,
+      "sentence_id": 19
+    },
+    {
+      "id": 120,
+      "text": "anyone.",
+      "start": 106.396,
+      "end": 107.097,
+      "sentence_id": 19
+    },
+    {
+      "id": 121,
+      "text": "I",
+      "start": 107.197,
+      "end": 107.297,
+      "sentence_id": 20
+    },
+    {
+      "id": 122,
+      "text": "know",
+      "start": 107.337,
+      "end": 107.517,
+      "sentence_id": 20
+    },
+    {
+      "id": 123,
+      "text": "She",
+      "start": 109.18,
+      "end": 109.24,
+      "sentence_id": 21
+    },
+    {
+      "id": 124,
+      "text": "shares",
+      "start": 109.26,
+      "end": 109.48,
+      "sentence_id": 21
+    },
+    {
+      "id": 125,
+      "text": "my",
+      "start": 109.56,
+      "end": 109.74,
+      "sentence_id": 21
+    },
+    {
+      "id": 126,
+      "text": "dreams.",
+      "start": 109.8,
+      "end": 110.461,
+      "sentence_id": 21
+    },
+    {
+      "id": 127,
+      "text": "I",
+      "start": 110.621,
+      "end": 110.721,
+      "sentence_id": 22
+    },
+    {
+      "id": 128,
+      "text": "hope",
+      "start": 110.781,
+      "end": 111.241,
+      "sentence_id": 22
+    },
+    {
+      "id": 129,
+      "text": "that",
+      "start": 111.421,
+      "end": 111.561,
+      "sentence_id": 22
+    },
+    {
+      "id": 130,
+      "text": "someday",
+      "start": 111.681,
+      "end": 112.282,
+      "sentence_id": 22
+    },
+    {
+      "id": 131,
+      "text": "I'll",
+      "start": 112.762,
+      "end": 112.902,
+      "sentence_id": 22
+    },
+    {
+      "id": 132,
+      "text": "share",
+      "start": 112.942,
+      "end": 113.222,
+      "sentence_id": 22
+    },
+    {
+      "id": 133,
+      "text": "her",
+      "start": 113.262,
+      "end": 113.623,
+      "sentence_id": 22
+    },
+    {
+      "id": 134,
+      "text": "home.",
+      "start": 113.683,
+      "end": 114.443,
+      "sentence_id": 22
+    },
+    {
+      "id": 135,
+      "text": "I",
+      "start": 116.544,
+      "end": 116.724,
+      "sentence_id": 23
+    },
+    {
+      "id": 136,
+      "text": "found",
+      "start": 116.784,
+      "end": 117.064,
+      "sentence_id": 23
+    },
+    {
+      "id": 137,
+      "text": "the",
+      "start": 117.104,
+      "end": 117.204,
+      "sentence_id": 23
+    },
+    {
+      "id": 138,
+      "text": "love",
+      "start": 117.265,
+      "end": 118.285,
+      "sentence_id": 23
+    },
+    {
+      "id": 139,
+      "text": "To",
+      "start": 120.746,
+      "end": 120.846,
+      "sentence_id": 24
+    },
+    {
+      "id": 140,
+      "text": "carry",
+      "start": 120.907,
+      "end": 121.307,
+      "sentence_id": 24
+    },
+    {
+      "id": 141,
+      "text": "more",
+      "start": 121.387,
+      "end": 121.787,
+      "sentence_id": 24
+    },
+    {
+      "id": 142,
+      "text": "than",
+      "start": 121.807,
+      "end": 122.147,
+      "sentence_id": 24
+    },
+    {
+      "id": 143,
+      "text": "just",
+      "start": 122.247,
+      "end": 122.728,
+      "sentence_id": 24
+    },
+    {
+      "id": 144,
+      "text": "my",
+      "start": 122.848,
+      "end": 123.048,
+      "sentence_id": 24
+    },
+    {
+      "id": 145,
+      "text": "secrets.",
+      "start": 123.108,
+      "end": 123.568,
+      "sentence_id": 24
+    },
+    {
+      "id": 146,
+      "text": "To",
+      "start": 123.768,
+      "end": 124.689,
+      "sentence_id": 25
+    },
+    {
+      "id": 147,
+      "text": "carry",
+      "start": 124.729,
+      "end": 125.069,
+      "sentence_id": 25
+    },
+    {
+      "id": 148,
+      "text": "love,",
+      "start": 125.149,
+      "end": 125.669,
+      "sentence_id": 25
+    },
+    {
+      "id": 149,
+      "text": "to",
+      "start": 126.129,
+      "end": 126.229,
+      "sentence_id": 25
+    },
+    {
+      "id": 150,
+      "text": "carry",
+      "start": 126.269,
+      "end": 126.63,
+      "sentence_id": 25
+    },
+    {
+      "id": 151,
+      "text": "children",
+      "start": 126.69,
+      "end": 127.59,
+      "sentence_id": 25
+    },
+    {
+      "id": 152,
+      "text": "of",
+      "start": 128.311,
+      "end": 128.431,
+      "sentence_id": 25
+    },
+    {
+      "id": 153,
+      "text": "our",
+      "start": 128.651,
+      "end": 128.811,
+      "sentence_id": 25
+    },
+    {
+      "id": 154,
+      "text": "own,",
+      "start": 128.831,
+      "end": 128.911,
+      "sentence_id": 25
+    },
+    {
+      "id": 155,
+      "text": "Listening",
+      "start": 176.198,
+      "end": 177.079,
+      "sentence_id": 26
+    },
+    {
+      "id": 156,
+      "text": "to",
+      "start": 177.199,
+      "end": 177.579,
+      "sentence_id": 26
+    },
+    {
+      "id": 157,
+      "text": "our",
+      "start": 177.819,
+      "end": 177.979,
+      "sentence_id": 26
+    },
+    {
+      "id": 158,
+      "text": "favorite",
+      "start": 178.079,
+      "end": 178.579,
+      "sentence_id": 26
+    },
+    {
+      "id": 159,
+      "text": "song.",
+      "start": 178.639,
+      "end": 178.94,
+      "sentence_id": 26
+    },
+    {
+      "id": 160,
+      "text": "When",
+      "start": 179.34,
+      "end": 179.58,
+      "sentence_id": 27
+    },
+    {
+      "id": 161,
+      "text": "I",
+      "start": 179.74,
+      "end": 179.84,
+      "sentence_id": 27
+    },
+    {
+      "id": 162,
+      "text": "saw",
+      "start": 179.92,
+      "end": 180.46,
+      "sentence_id": 27
+    },
+    {
+      "id": 163,
+      "text": "you",
+      "start": 180.56,
+      "end": 180.901,
+      "sentence_id": 27
+    },
+    {
+      "id": 164,
+      "text": "in",
+      "start": 181.261,
+      "end": 181.501,
+      "sentence_id": 27
+    },
+    {
+      "id": 165,
+      "text": "that",
+      "start": 181.541,
+      "end": 181.781,
+      "sentence_id": 27
+    },
+    {
+      "id": 166,
+      "text": "dress",
+      "start": 181.881,
+      "end": 182.401,
+      "sentence_id": 27
+    },
+    {
+      "id": 167,
+      "text": "Looking",
+      "start": 182.922,
+      "end": 183.342,
+      "sentence_id": 28
+    },
+    {
+      "id": 168,
+      "text": "so",
+      "start": 183.422,
+      "end": 183.682,
+      "sentence_id": 28
+    },
+    {
+      "id": 169,
+      "text": "beautiful,",
+      "start": 183.762,
+      "end": 184.663,
+      "sentence_id": 28
+    },
+    {
+      "id": 170,
+      "text": "I",
+      "start": 224.976,
+      "end": 225.036,
+      "sentence_id": 28
+    },
+    {
+      "id": 171,
+      "text": "have",
+      "start": 225.097,
+      "end": 225.337,
+      "sentence_id": 28
+    },
+    {
+      "id": 172,
+      "text": "faith",
+      "start": 225.437,
+      "end": 226.037,
+      "sentence_id": 28
+    },
+    {
+      "id": 173,
+      "text": "in",
+      "start": 226.177,
+      "end": 226.378,
+      "sentence_id": 28
+    },
+    {
+      "id": 174,
+      "text": "what",
+      "start": 226.498,
+      "end": 226.898,
+      "sentence_id": 28
+    },
+    {
+      "id": 175,
+      "text": "I",
+      "start": 227.058,
+      "end": 227.178,
+      "sentence_id": 28
+    },
+    {
+      "id": 176,
+      "text": "see.",
+      "start": 227.318,
+      "end": 227.679,
+      "sentence_id": 28
+    },
+    {
+      "id": 177,
+      "text": "Now",
+      "start": 227.699,
+      "end": 228.58,
+      "sentence_id": 29
+    },
+    {
+      "id": 178,
+      "text": "I",
+      "start": 228.74,
+      "end": 228.84,
+      "sentence_id": 29
+    },
+    {
+      "id": 179,
+      "text": "know",
+      "start": 228.9,
+      "end": 229.18,
+      "sentence_id": 29
+    },
+    {
+      "id": 180,
+      "text": "I",
+      "start": 229.6,
+      "end": 229.721,
+      "sentence_id": 29
+    },
+    {
+      "id": 181,
+      "text": "have",
+      "start": 229.801,
+      "end": 230.081,
+      "sentence_id": 29
+    },
+    {
+      "id": 182,
+      "text": "met",
+      "start": 230.181,
+      "end": 230.862,
+      "sentence_id": 29
+    },
+    {
+      "id": 183,
+      "text": "an",
+      "start": 230.922,
+      "end": 231.062,
+      "sentence_id": 29
+    },
+    {
+      "id": 184,
+      "text": "angel",
+      "start": 231.462,
+      "end": 232.043,
+      "sentence_id": 29
+    },
+    {
+      "id": 185,
+      "text": "In",
+      "start": 232.783,
+      "end": 232.923,
+      "sentence_id": 30
+    },
+    {
+      "id": 186,
+      "text": "person",
+      "start": 233.084,
+      "end": 233.924,
+      "sentence_id": 30
+    },
+    {
+      "id": 187,
+      "text": "and",
+      "start": 234.124,
+      "end": 234.785,
+      "sentence_id": 30
+    },
+    {
+      "id": 188,
+      "text": "she",
+      "start": 234.905,
+      "end": 235.886,
+      "sentence_id": 30
+    },
+    {
+      "id": 189,
+      "text": "looks",
+      "start": 235.946,
+      "end": 236.286,
+      "sentence_id": 30
+    },
+    {
+      "id": 190,
+      "text": "perfect.",
+      "start": 236.847,
+      "end": 237.527,
+      "sentence_id": 30
+    },
+    {
+      "id": 191,
+      "text": "I",
+      "start": 238.468,
+      "end": 238.568,
+      "sentence_id": 31
+    },
+    {
+      "id": 192,
+      "text": "don't",
+      "start": 238.668,
+      "end": 239.549,
+      "sentence_id": 31
+    },
+    {
+      "id": 193,
+      "text": "deserve",
+      "start": 239.649,
+      "end": 241.571,
+      "sentence_id": 31
+    },
+    {
+      "id": 194,
+      "text": "that.",
+      "start": 241.651,
+      "end": 241.951,
+      "sentence_id": 31
+    },
+    {
+      "id": 195,
+      "text": "You",
+      "start": 242.532,
+      "end": 243.373,
+      "sentence_id": 32
+    },
+    {
+      "id": 196,
+      "text": "look",
+      "start": 243.473,
+      "end": 243.833,
+      "sentence_id": 32
+    },
+    {
+      "id": 197,
+      "text": "perfect",
+      "start": 244.434,
+      "end": 245.715,
+      "sentence_id": 32
+    },
+    {
+      "id": 198,
+      "text": "tonight,",
+      "start": 245.995,
+      "end": 246.435,
+      "sentence_id": 32
+    },
+    {
+      "id": 199,
+      "text": "you.",
+      "start": 253.724,
+      "end": 253.888,
+      "sentence_id": 32
+    }
+  ]
+}

@@ -1,0 +1,1626 @@
+{
+  "song_id": "1",
+  "title": "Die On This Hill",
+  "artist": "Sienna Spiro",
+  "audio_file": "die-on-this-hill.mp3",
+  "duration": 217.009,
+  "words": [
+    {
+      "id": 0,
+      "text": "Got",
+      "start": 16.555,
+      "end": 16.895,
+      "sentence_id": 0
+    },
+    {
+      "id": 1,
+      "text": "me",
+      "start": 16.955,
+      "end": 17.195,
+      "sentence_id": 0
+    },
+    {
+      "id": 2,
+      "text": "to",
+      "start": 17.215,
+      "end": 17.335,
+      "sentence_id": 0
+    },
+    {
+      "id": 3,
+      "text": "stay,",
+      "start": 17.355,
+      "end": 17.996,
+      "sentence_id": 0
+    },
+    {
+      "id": 4,
+      "text": "Said",
+      "start": 19.357,
+      "end": 19.777,
+      "sentence_id": 1
+    },
+    {
+      "id": 5,
+      "text": "that",
+      "start": 19.837,
+      "end": 20.077,
+      "sentence_id": 1
+    },
+    {
+      "id": 6,
+      "text": "you",
+      "start": 20.097,
+      "end": 20.317,
+      "sentence_id": 1
+    },
+    {
+      "id": 7,
+      "text": "need",
+      "start": 20.337,
+      "end": 20.697,
+      "sentence_id": 1
+    },
+    {
+      "id": 8,
+      "text": "me.",
+      "start": 20.737,
+      "end": 21.117,
+      "sentence_id": 1
+    },
+    {
+      "id": 9,
+      "text": "Stop,",
+      "start": 22.258,
+      "end": 22.698,
+      "sentence_id": 2
+    },
+    {
+      "id": 10,
+      "text": "cause",
+      "start": 22.778,
+      "end": 23.099,
+      "sentence_id": 2
+    },
+    {
+      "id": 11,
+      "text": "it's",
+      "start": 23.179,
+      "end": 23.299,
+      "sentence_id": 2
+    },
+    {
+      "id": 12,
+      "text": "worse.",
+      "start": 23.399,
+      "end": 23.919,
+      "sentence_id": 2
+    },
+    {
+      "id": 13,
+      "text": "Don't",
+      "start": 25.28,
+      "end": 25.7,
+      "sentence_id": 3
+    },
+    {
+      "id": 14,
+      "text": "ever",
+      "start": 25.86,
+      "end": 26.14,
+      "sentence_id": 3
+    },
+    {
+      "id": 15,
+      "text": "mean",
+      "start": 26.2,
+      "end": 26.56,
+      "sentence_id": 3
+    },
+    {
+      "id": 16,
+      "text": "it,",
+      "start": 26.66,
+      "end": 26.981,
+      "sentence_id": 3
+    },
+    {
+      "id": 17,
+      "text": "no,",
+      "start": 27.341,
+      "end": 27.881,
+      "sentence_id": 3
+    },
+    {
+      "id": 18,
+      "text": "they",
+      "start": 28.001,
+      "end": 28.181,
+      "sentence_id": 3
+    },
+    {
+      "id": 19,
+      "text": "don't.",
+      "start": 28.201,
+      "end": 28.782,
+      "sentence_id": 3
+    },
+    {
+      "id": 20,
+      "text": "At",
+      "start": 30.843,
+      "end": 30.943,
+      "sentence_id": 4
+    },
+    {
+      "id": 21,
+      "text": "least",
+      "start": 30.963,
+      "end": 31.243,
+      "sentence_id": 4
+    },
+    {
+      "id": 22,
+      "text": "now",
+      "start": 31.363,
+      "end": 32.003,
+      "sentence_id": 4
+    },
+    {
+      "id": 23,
+      "text": "tell",
+      "start": 32.043,
+      "end": 32.343,
+      "sentence_id": 4
+    },
+    {
+      "id": 24,
+      "text": "me",
+      "start": 32.444,
+      "end": 32.864,
+      "sentence_id": 4
+    },
+    {
+      "id": 25,
+      "text": "There'll",
+      "start": 34.064,
+      "end": 34.385,
+      "sentence_id": 5
+    },
+    {
+      "id": 26,
+      "text": "be",
+      "start": 34.445,
+      "end": 34.705,
+      "sentence_id": 5
+    },
+    {
+      "id": 27,
+      "text": "a",
+      "start": 34.765,
+      "end": 34.845,
+      "sentence_id": 5
+    },
+    {
+      "id": 28,
+      "text": "day",
+      "start": 34.885,
+      "end": 35.525,
+      "sentence_id": 5
+    },
+    {
+      "id": 29,
+      "text": "I'll",
+      "start": 36.786,
+      "end": 36.886,
+      "sentence_id": 5
+    },
+    {
+      "id": 30,
+      "text": "be",
+      "start": 36.966,
+      "end": 37.266,
+      "sentence_id": 5
+    },
+    {
+      "id": 31,
+      "text": "more",
+      "start": 37.306,
+      "end": 37.546,
+      "sentence_id": 5
+    },
+    {
+      "id": 32,
+      "text": "creative-",
+      "start": 37.606,
+      "end": 38.667,
+      "sentence_id": 5
+    },
+    {
+      "id": 33,
+      "text": "A",
+      "start": 39.667,
+      "end": 39.747,
+      "sentence_id": 6
+    },
+    {
+      "id": 34,
+      "text": "poetic",
+      "start": 39.847,
+      "end": 40.728,
+      "sentence_id": 6
+    },
+    {
+      "id": 35,
+      "text": "way",
+      "start": 40.788,
+      "end": 41.148,
+      "sentence_id": 6
+    },
+    {
+      "id": 36,
+      "text": "To",
+      "start": 41.168,
+      "end": 41.368,
+      "sentence_id": 7
+    },
+    {
+      "id": 37,
+      "text": "say",
+      "start": 42.689,
+      "end": 43.149,
+      "sentence_id": 7
+    },
+    {
+      "id": 38,
+      "text": "I'm",
+      "start": 43.249,
+      "end": 43.389,
+      "sentence_id": 7
+    },
+    {
+      "id": 39,
+      "text": "not",
+      "start": 43.429,
+      "end": 43.609,
+      "sentence_id": 7
+    },
+    {
+      "id": 40,
+      "text": "leaving",
+      "start": 43.71,
+      "end": 44.61,
+      "sentence_id": 7
+    },
+    {
+      "id": 41,
+      "text": "to",
+      "start": 44.75,
+      "end": 45.27,
+      "sentence_id": 7
+    },
+    {
+      "id": 42,
+      "text": "the",
+      "start": 45.49,
+      "end": 45.631,
+      "sentence_id": 7
+    },
+    {
+      "id": 43,
+      "text": "world",
+      "start": 45.671,
+      "end": 46.391,
+      "sentence_id": 7
+    },
+    {
+      "id": 44,
+      "text": "That",
+      "start": 48.37,
+      "end": 48.611,
+      "sentence_id": 8
+    },
+    {
+      "id": 45,
+      "text": "took",
+      "start": 48.671,
+      "end": 49.856,
+      "sentence_id": 8
+    },
+    {
+      "id": 46,
+      "text": "your",
+      "start": 49.956,
+      "end": 50.137,
+      "sentence_id": 8
+    },
+    {
+      "id": 47,
+      "text": "face.",
+      "start": 50.197,
+      "end": 50.579,
+      "sentence_id": 8
+    },
+    {
+      "id": 48,
+      "text": "I'll",
+      "start": 54.659,
+      "end": 54.859,
+      "sentence_id": 9
+    },
+    {
+      "id": 49,
+      "text": "take",
+      "start": 54.899,
+      "end": 55.239,
+      "sentence_id": 9
+    },
+    {
+      "id": 50,
+      "text": "my",
+      "start": 55.279,
+      "end": 55.559,
+      "sentence_id": 9
+    },
+    {
+      "id": 51,
+      "text": "pride.",
+      "start": 55.599,
+      "end": 56.4,
+      "sentence_id": 9
+    },
+    {
+      "id": 52,
+      "text": "Stayed",
+      "start": 57.3,
+      "end": 57.92,
+      "sentence_id": 10
+    },
+    {
+      "id": 53,
+      "text": "in",
+      "start": 58.2,
+      "end": 58.46,
+      "sentence_id": 10
+    },
+    {
+      "id": 54,
+      "text": "fear.",
+      "start": 58.56,
+      "end": 59.72,
+      "sentence_id": 10
+    },
+    {
+      "id": 55,
+      "text": "No,",
+      "start": 60.341,
+      "end": 60.721,
+      "sentence_id": 11
+    },
+    {
+      "id": 56,
+      "text": "I'm",
+      "start": 60.901,
+      "end": 61.061,
+      "sentence_id": 11
+    },
+    {
+      "id": 57,
+      "text": "not",
+      "start": 61.101,
+      "end": 61.341,
+      "sentence_id": 11
+    },
+    {
+      "id": 58,
+      "text": "blind,",
+      "start": 61.381,
+      "end": 62.441,
+      "sentence_id": 11
+    },
+    {
+      "id": 59,
+      "text": "Just",
+      "start": 62.901,
+      "end": 63.121,
+      "sentence_id": 12
+    },
+    {
+      "id": 60,
+      "text": "seeing",
+      "start": 63.201,
+      "end": 64.062,
+      "sentence_id": 12
+    },
+    {
+      "id": 61,
+      "text": "it",
+      "start": 64.142,
+      "end": 64.282,
+      "sentence_id": 12
+    },
+    {
+      "id": 62,
+      "text": "through.",
+      "start": 64.362,
+      "end": 65.642,
+      "sentence_id": 12
+    },
+    {
+      "id": 63,
+      "text": "You",
+      "start": 66.122,
+      "end": 66.462,
+      "sentence_id": 13
+    },
+    {
+      "id": 64,
+      "text": "take",
+      "start": 66.502,
+      "end": 66.842,
+      "sentence_id": 13
+    },
+    {
+      "id": 65,
+      "text": "my",
+      "start": 66.943,
+      "end": 68.243,
+      "sentence_id": 13
+    },
+    {
+      "id": 66,
+      "text": "life",
+      "start": 68.383,
+      "end": 68.943,
+      "sentence_id": 13
+    },
+    {
+      "id": 67,
+      "text": "Just",
+      "start": 69.043,
+      "end": 69.423,
+      "sentence_id": 14
+    },
+    {
+      "id": 68,
+      "text": "for",
+      "start": 69.483,
+      "end": 69.823,
+      "sentence_id": 14
+    },
+    {
+      "id": 69,
+      "text": "the",
+      "start": 69.863,
+      "end": 70.123,
+      "sentence_id": 14
+    },
+    {
+      "id": 70,
+      "text": "thrill.",
+      "start": 70.223,
+      "end": 71.184,
+      "sentence_id": 14
+    },
+    {
+      "id": 71,
+      "text": "I'll",
+      "start": 72.124,
+      "end": 72.324,
+      "sentence_id": 15
+    },
+    {
+      "id": 72,
+      "text": "take",
+      "start": 72.404,
+      "end": 73.244,
+      "sentence_id": 15
+    },
+    {
+      "id": 73,
+      "text": "tonight",
+      "start": 73.284,
+      "end": 73.864,
+      "sentence_id": 15
+    },
+    {
+      "id": 74,
+      "text": "And",
+      "start": 74.725,
+      "end": 74.825,
+      "sentence_id": 16
+    },
+    {
+      "id": 75,
+      "text": "die",
+      "start": 74.885,
+      "end": 75.385,
+      "sentence_id": 16
+    },
+    {
+      "id": 76,
+      "text": "on",
+      "start": 75.505,
+      "end": 75.645,
+      "sentence_id": 16
+    },
+    {
+      "id": 77,
+      "text": "the",
+      "start": 75.705,
+      "end": 75.925,
+      "sentence_id": 16
+    },
+    {
+      "id": 78,
+      "text": "still.",
+      "start": 76.005,
+      "end": 77.205,
+      "sentence_id": 16
+    },
+    {
+      "id": 79,
+      "text": "I",
+      "start": 78.926,
+      "end": 79.146,
+      "sentence_id": 17
+    },
+    {
+      "id": 80,
+      "text": "am",
+      "start": 79.946,
+      "end": 80.106,
+      "sentence_id": 17
+    },
+    {
+      "id": 81,
+      "text": "Waze",
+      "start": 81.187,
+      "end": 82.087,
+      "sentence_id": 18
+    },
+    {
+      "id": 82,
+      "text": "will,",
+      "start": 82.127,
+      "end": 82.467,
+      "sentence_id": 18
+    },
+    {
+      "id": 83,
+      "text": "stubborn",
+      "start": 89.135,
+      "end": 89.935,
+      "sentence_id": 18
+    },
+    {
+      "id": 84,
+      "text": "and",
+      "start": 89.995,
+      "end": 90.075,
+      "sentence_id": 18
+    },
+    {
+      "id": 85,
+      "text": "patient.",
+      "start": 90.115,
+      "end": 90.835,
+      "sentence_id": 18
+    },
+    {
+      "id": 86,
+      "text": "but",
+      "start": 91.976,
+      "end": 92.176,
+      "sentence_id": 19
+    },
+    {
+      "id": 87,
+      "text": "you",
+      "start": 92.236,
+      "end": 92.516,
+      "sentence_id": 19
+    },
+    {
+      "id": 88,
+      "text": "wrote",
+      "start": 92.576,
+      "end": 92.856,
+      "sentence_id": 19
+    },
+    {
+      "id": 89,
+      "text": "the",
+      "start": 92.936,
+      "end": 93.076,
+      "sentence_id": 19
+    },
+    {
+      "id": 90,
+      "text": "book.",
+      "start": 93.116,
+      "end": 93.456,
+      "sentence_id": 19
+    },
+    {
+      "id": 91,
+      "text": "I",
+      "start": 94.956,
+      "end": 95.036,
+      "sentence_id": 20
+    },
+    {
+      "id": 92,
+      "text": "just",
+      "start": 95.116,
+      "end": 95.436,
+      "sentence_id": 20
+    },
+    {
+      "id": 93,
+      "text": "took",
+      "start": 95.476,
+      "end": 95.736,
+      "sentence_id": 20
+    },
+    {
+      "id": 94,
+      "text": "a",
+      "start": 95.877,
+      "end": 95.977,
+      "sentence_id": 20
+    },
+    {
+      "id": 95,
+      "text": "page",
+      "start": 96.017,
+      "end": 96.377,
+      "sentence_id": 20
+    },
+    {
+      "id": 96,
+      "text": "out:",
+      "start": 96.837,
+      "end": 97.117,
+      "sentence_id": 20
+    },
+    {
+      "id": 97,
+      "text": "to",
+      "start": 97.277,
+      "end": 97.677,
+      "sentence_id": 20
+    },
+    {
+      "id": 98,
+      "text": "be",
+      "start": 97.837,
+      "end": 98.037,
+      "sentence_id": 20
+    },
+    {
+      "id": 99,
+      "text": "loved,",
+      "start": 98.057,
+      "end": 98.337,
+      "sentence_id": 20
+    },
+    {
+      "id": 100,
+      "text": "to",
+      "start": 100.578,
+      "end": 100.778,
+      "sentence_id": 20
+    },
+    {
+      "id": 101,
+      "text": "be",
+      "start": 100.798,
+      "end": 100.958,
+      "sentence_id": 20
+    },
+    {
+      "id": 102,
+      "text": "loved",
+      "start": 100.998,
+      "end": 101.278,
+      "sentence_id": 20
+    },
+    {
+      "id": 103,
+      "text": "and",
+      "start": 101.838,
+      "end": 102.038,
+      "sentence_id": 20
+    },
+    {
+      "id": 104,
+      "text": "nothing",
+      "start": 102.058,
+      "end": 102.418,
+      "sentence_id": 20
+    },
+    {
+      "id": 105,
+      "text": "more.",
+      "start": 102.478,
+      "end": 103.078,
+      "sentence_id": 20
+    },
+    {
+      "id": 106,
+      "text": "and",
+      "start": 103.658,
+      "end": 103.798,
+      "sentence_id": 21
+    },
+    {
+      "id": 107,
+      "text": "you",
+      "start": 103.878,
+      "end": 104.178,
+      "sentence_id": 21
+    },
+    {
+      "id": 108,
+      "text": "kept",
+      "start": 104.238,
+      "end": 104.518,
+      "sentence_id": 21
+    },
+    {
+      "id": 109,
+      "text": "your",
+      "start": 104.578,
+      "end": 104.878,
+      "sentence_id": 21
+    },
+    {
+      "id": 110,
+      "text": "word.",
+      "start": 104.938,
+      "end": 105.299,
+      "sentence_id": 21
+    },
+    {
+      "id": 111,
+      "text": "do",
+      "start": 106.499,
+      "end": 106.679,
+      "sentence_id": 22
+    },
+    {
+      "id": 112,
+      "text": "you",
+      "start": 106.699,
+      "end": 107.019,
+      "sentence_id": 22
+    },
+    {
+      "id": 113,
+      "text": "wanna",
+      "start": 107.059,
+      "end": 107.579,
+      "sentence_id": 22
+    },
+    {
+      "id": 114,
+      "text": "matter",
+      "start": 107.619,
+      "end": 108.059,
+      "sentence_id": 22
+    },
+    {
+      "id": 115,
+      "text": "the",
+      "start": 109.439,
+      "end": 109.639,
+      "sentence_id": 22
+    },
+    {
+      "id": 116,
+      "text": "way",
+      "start": 109.659,
+      "end": 110.0,
+      "sentence_id": 22
+    },
+    {
+      "id": 117,
+      "text": "that",
+      "start": 110.04,
+      "end": 110.2,
+      "sentence_id": 22
+    },
+    {
+      "id": 118,
+      "text": "someone",
+      "start": 110.26,
+      "end": 110.86,
+      "sentence_id": 22
+    },
+    {
+      "id": 119,
+      "text": "leaves",
+      "start": 110.9,
+      "end": 111.2,
+      "sentence_id": 22
+    },
+    {
+      "id": 120,
+      "text": "this",
+      "start": 111.26,
+      "end": 111.5,
+      "sentence_id": 22
+    },
+    {
+      "id": 121,
+      "text": "world?",
+      "start": 111.58,
+      "end": 111.74,
+      "sentence_id": 22
+    },
+    {
+      "id": 122,
+      "text": "So",
+      "start": 112.658,
+      "end": 113.119,
+      "sentence_id": 23
+    },
+    {
+      "id": 123,
+      "text": "just",
+      "start": 113.139,
+      "end": 113.359,
+      "sentence_id": 23
+    },
+    {
+      "id": 124,
+      "text": "levels",
+      "start": 113.539,
+      "end": 114.541,
+      "sentence_id": 23
+    },
+    {
+      "id": 125,
+      "text": "to",
+      "start": 114.621,
+      "end": 114.922,
+      "sentence_id": 23
+    },
+    {
+      "id": 126,
+      "text": "me",
+      "start": 115.202,
+      "end": 115.483,
+      "sentence_id": 23
+    },
+    {
+      "id": 127,
+      "text": "now,",
+      "start": 115.563,
+      "end": 116.064,
+      "sentence_id": 23
+    },
+    {
+      "id": 128,
+      "text": "To",
+      "start": 116.765,
+      "end": 117.185,
+      "sentence_id": 24
+    },
+    {
+      "id": 129,
+      "text": "me.",
+      "start": 117.205,
+      "end": 117.346,
+      "sentence_id": 24
+    },
+    {
+      "id": 130,
+      "text": "now.",
+      "start": 117.426,
+      "end": 117.566,
+      "sentence_id": 25
+    },
+    {
+      "id": 131,
+      "text": "I'll",
+      "start": 124.492,
+      "end": 124.652,
+      "sentence_id": 26
+    },
+    {
+      "id": 132,
+      "text": "take",
+      "start": 124.712,
+      "end": 125.032,
+      "sentence_id": 26
+    },
+    {
+      "id": 133,
+      "text": "my",
+      "start": 125.092,
+      "end": 125.352,
+      "sentence_id": 26
+    },
+    {
+      "id": 134,
+      "text": "pride,",
+      "start": 125.412,
+      "end": 127.073,
+      "sentence_id": 26
+    },
+    {
+      "id": 135,
+      "text": "stand",
+      "start": 127.133,
+      "end": 127.653,
+      "sentence_id": 26
+    },
+    {
+      "id": 136,
+      "text": "here",
+      "start": 127.753,
+      "end": 128.353,
+      "sentence_id": 26
+    },
+    {
+      "id": 137,
+      "text": "for",
+      "start": 128.433,
+      "end": 129.634,
+      "sentence_id": 26
+    },
+    {
+      "id": 138,
+      "text": "you.",
+      "start": 129.794,
+      "end": 130.134,
+      "sentence_id": 26
+    },
+    {
+      "id": 139,
+      "text": "No,",
+      "start": 130.214,
+      "end": 130.574,
+      "sentence_id": 27
+    },
+    {
+      "id": 140,
+      "text": "I'm",
+      "start": 130.754,
+      "end": 130.914,
+      "sentence_id": 27
+    },
+    {
+      "id": 141,
+      "text": "not",
+      "start": 130.954,
+      "end": 131.174,
+      "sentence_id": 27
+    },
+    {
+      "id": 142,
+      "text": "blind,",
+      "start": 131.214,
+      "end": 132.375,
+      "sentence_id": 27
+    },
+    {
+      "id": 143,
+      "text": "just",
+      "start": 132.655,
+      "end": 133.055,
+      "sentence_id": 27
+    },
+    {
+      "id": 144,
+      "text": "seeing",
+      "start": 133.075,
+      "end": 133.855,
+      "sentence_id": 27
+    },
+    {
+      "id": 145,
+      "text": "it",
+      "start": 133.935,
+      "end": 134.055,
+      "sentence_id": 27
+    },
+    {
+      "id": 146,
+      "text": "through.",
+      "start": 134.155,
+      "end": 135.476,
+      "sentence_id": 27
+    },
+    {
+      "id": 147,
+      "text": "You",
+      "start": 135.976,
+      "end": 136.256,
+      "sentence_id": 28
+    },
+    {
+      "id": 148,
+      "text": "take",
+      "start": 136.316,
+      "end": 136.596,
+      "sentence_id": 28
+    },
+    {
+      "id": 149,
+      "text": "my",
+      "start": 136.676,
+      "end": 137.996,
+      "sentence_id": 28
+    },
+    {
+      "id": 150,
+      "text": "life,",
+      "start": 138.176,
+      "end": 138.777,
+      "sentence_id": 28
+    },
+    {
+      "id": 151,
+      "text": "just",
+      "start": 138.857,
+      "end": 139.217,
+      "sentence_id": 28
+    },
+    {
+      "id": 152,
+      "text": "for",
+      "start": 139.277,
+      "end": 139.617,
+      "sentence_id": 28
+    },
+    {
+      "id": 153,
+      "text": "the",
+      "start": 139.637,
+      "end": 139.897,
+      "sentence_id": 28
+    },
+    {
+      "id": 154,
+      "text": "thrill.",
+      "start": 140.017,
+      "end": 141.397,
+      "sentence_id": 28
+    },
+    {
+      "id": 155,
+      "text": "I'll",
+      "start": 141.958,
+      "end": 142.158,
+      "sentence_id": 29
+    },
+    {
+      "id": 156,
+      "text": "take",
+      "start": 142.258,
+      "end": 143.118,
+      "sentence_id": 29
+    },
+    {
+      "id": 157,
+      "text": "tonight,",
+      "start": 143.138,
+      "end": 143.678,
+      "sentence_id": 29
+    },
+    {
+      "id": 158,
+      "text": "and",
+      "start": 144.538,
+      "end": 144.618,
+      "sentence_id": 29
+    },
+    {
+      "id": 159,
+      "text": "die",
+      "start": 144.698,
+      "end": 145.139,
+      "sentence_id": 29
+    },
+    {
+      "id": 160,
+      "text": "on",
+      "start": 145.259,
+      "end": 145.499,
+      "sentence_id": 29
+    },
+    {
+      "id": 161,
+      "text": "this",
+      "start": 145.519,
+      "end": 145.699,
+      "sentence_id": 29
+    },
+    {
+      "id": 162,
+      "text": "hill.",
+      "start": 145.839,
+      "end": 147.339,
+      "sentence_id": 29
+    },
+    {
+      "id": 163,
+      "text": "I",
+      "start": 147.739,
+      "end": 147.879,
+      "sentence_id": 30
+    },
+    {
+      "id": 164,
+      "text": "am.",
+      "start": 147.959,
+      "end": 147.999,
+      "sentence_id": 30
+    },
+    {
+      "id": 165,
+      "text": "I'll",
+      "start": 152.161,
+      "end": 152.362,
+      "sentence_id": 31
+    },
+    {
+      "id": 166,
+      "text": "be",
+      "start": 152.782,
+      "end": 153.202,
+      "sentence_id": 31
+    },
+    {
+      "id": 167,
+      "text": "here",
+      "start": 153.822,
+      "end": 154.043,
+      "sentence_id": 31
+    },
+    {
+      "id": 168,
+      "text": "the",
+      "start": 154.083,
+      "end": 154.563,
+      "sentence_id": 31
+    },
+    {
+      "id": 169,
+      "text": "whole",
+      "start": 154.603,
+      "end": 155.283,
+      "sentence_id": 31
+    },
+    {
+      "id": 170,
+      "text": "night.",
+      "start": 155.323,
+      "end": 155.804,
+      "sentence_id": 31
+    },
+    {
+      "id": 171,
+      "text": "I'll",
+      "start": 156.784,
+      "end": 156.904,
+      "sentence_id": 32
+    },
+    {
+      "id": 172,
+      "text": "be",
+      "start": 156.944,
+      "end": 157.084,
+      "sentence_id": 32
+    },
+    {
+      "id": 173,
+      "text": "here",
+      "start": 157.144,
+      "end": 157.385,
+      "sentence_id": 32
+    },
+    {
+      "id": 174,
+      "text": "cause",
+      "start": 157.425,
+      "end": 157.605,
+      "sentence_id": 32
+    },
+    {
+      "id": 175,
+      "text": "I",
+      "start": 157.625,
+      "end": 157.645,
+      "sentence_id": 32
+    },
+    {
+      "id": 176,
+      "text": "can't.",
+      "start": 157.665,
+      "end": 157.905,
+      "sentence_id": 32
+    },
+    {
+      "id": 177,
+      "text": "Yeah,",
+      "start": 157.965,
+      "end": 159.746,
+      "sentence_id": 33
+    },
+    {
+      "id": 178,
+      "text": "I",
+      "start": 159.846,
+      "end": 159.946,
+      "sentence_id": 33
+    },
+    {
+      "id": 179,
+      "text": "know",
+      "start": 159.986,
+      "end": 160.206,
+      "sentence_id": 33
+    },
+    {
+      "id": 180,
+      "text": "you",
+      "start": 160.286,
+      "end": 160.506,
+      "sentence_id": 33
+    },
+    {
+      "id": 181,
+      "text": "don't",
+      "start": 160.546,
+      "end": 161.027,
+      "sentence_id": 33
+    },
+    {
+      "id": 182,
+      "text": "care.",
+      "start": 161.127,
+      "end": 162.568,
+      "sentence_id": 33
+    },
+    {
+      "id": 183,
+      "text": "I",
+      "start": 162.708,
+      "end": 162.868,
+      "sentence_id": 34
+    },
+    {
+      "id": 184,
+      "text": "know",
+      "start": 162.928,
+      "end": 163.468,
+      "sentence_id": 34
+    },
+    {
+      "id": 185,
+      "text": "nothing",
+      "start": 163.688,
+      "end": 164.249,
+      "sentence_id": 34
+    },
+    {
+      "id": 186,
+      "text": "could",
+      "start": 164.329,
+      "end": 164.629,
+      "sentence_id": 34
+    },
+    {
+      "id": 187,
+      "text": "matter.",
+      "start": 164.749,
+      "end": 165.489,
+      "sentence_id": 34
+    },
+    {
+      "id": 188,
+      "text": "God,",
+      "start": 165.83,
+      "end": 166.19,
+      "sentence_id": 35
+    },
+    {
+      "id": 189,
+      "text": "I",
+      "start": 166.33,
+      "end": 166.43,
+      "sentence_id": 35
+    },
+    {
+      "id": 190,
+      "text": "wish",
+      "start": 166.65,
+      "end": 166.87,
+      "sentence_id": 35
+    },
+    {
+      "id": 191,
+      "text": "something",
+      "start": 166.95,
+      "end": 167.551,
+      "sentence_id": 35
+    },
+    {
+      "id": 192,
+      "text": "mattered",
+      "start": 167.691,
+      "end": 168.311,
+      "sentence_id": 35
+    },
+    {
+      "id": 193,
+      "text": "to",
+      "start": 168.391,
+      "end": 168.571,
+      "sentence_id": 35
+    },
+    {
+      "id": 194,
+      "text": "you.",
+      "start": 168.791,
+      "end": 168.991,
+      "sentence_id": 35
+    },
+    {
+      "id": 195,
+      "text": "Just",
+      "start": 174.468,
+      "end": 174.628,
+      "sentence_id": 36
+    },
+    {
+      "id": 196,
+      "text": "take",
+      "start": 174.648,
+      "end": 174.988,
+      "sentence_id": 36
+    },
+    {
+      "id": 197,
+      "text": "my",
+      "start": 175.028,
+      "end": 175.128,
+      "sentence_id": 36
+    },
+    {
+      "id": 198,
+      "text": "pride,",
+      "start": 175.609,
+      "end": 176.509,
+      "sentence_id": 36
+    },
+    {
+      "id": 199,
+      "text": "standing",
+      "start": 176.99,
+      "end": 178.17,
+      "sentence_id": 36
+    },
+    {
+      "id": 200,
+      "text": "for",
+      "start": 178.231,
+      "end": 178.631,
+      "sentence_id": 36
+    },
+    {
+      "id": 201,
+      "text": "you.",
+      "start": 178.711,
+      "end": 178.971,
+      "sentence_id": 36
+    },
+    {
+      "id": 202,
+      "text": "No,",
+      "start": 179.351,
+      "end": 180.372,
+      "sentence_id": 37
+    },
+    {
+      "id": 203,
+      "text": "I'm",
+      "start": 180.592,
+      "end": 180.712,
+      "sentence_id": 37
+    },
+    {
+      "id": 204,
+      "text": "not",
+      "start": 180.772,
+      "end": 181.012,
+      "sentence_id": 37
+    },
+    {
+      "id": 205,
+      "text": "blind,",
+      "start": 181.072,
+      "end": 182.173,
+      "sentence_id": 37
+    },
+    {
+      "id": 206,
+      "text": "just",
+      "start": 182.453,
+      "end": 182.814,
+      "sentence_id": 37
+    },
+    {
+      "id": 207,
+      "text": "seeing",
+      "start": 182.974,
+      "end": 183.654,
+      "sentence_id": 37
+    },
+    {
+      "id": 208,
+      "text": "it",
+      "start": 183.674,
+      "end": 183.954,
+      "sentence_id": 37
+    },
+    {
+      "id": 209,
+      "text": "through.",
+      "start": 184.034,
+      "end": 185.836,
+      "sentence_id": 37
+    },
+    {
+      "id": 210,
+      "text": "You",
+      "start": 185.876,
+      "end": 186.076,
+      "sentence_id": 38
+    },
+    {
+      "id": 211,
+      "text": "take",
+      "start": 186.136,
+      "end": 186.496,
+      "sentence_id": 38
+    },
+    {
+      "id": 212,
+      "text": "my",
+      "start": 186.736,
+      "end": 186.956,
+      "sentence_id": 38
+    },
+    {
+      "id": 213,
+      "text": "life,",
+      "start": 187.197,
+      "end": 188.658,
+      "sentence_id": 38
+    },
+    {
+      "id": 214,
+      "text": "just",
+      "start": 188.718,
+      "end": 189.078,
+      "sentence_id": 38
+    },
+    {
+      "id": 215,
+      "text": "for",
+      "start": 189.138,
+      "end": 189.458,
+      "sentence_id": 38
+    },
+    {
+      "id": 216,
+      "text": "the",
+      "start": 189.478,
+      "end": 189.758,
+      "sentence_id": 38
+    },
+    {
+      "id": 217,
+      "text": "thrill.",
+      "start": 189.878,
+      "end": 190.899,
+      "sentence_id": 38
+    },
+    {
+      "id": 218,
+      "text": "Well,",
+      "start": 191.479,
+      "end": 191.66,
+      "sentence_id": 39
+    },
+    {
+      "id": 219,
+      "text": "I'll",
+      "start": 191.78,
+      "end": 192.0,
+      "sentence_id": 39
+    },
+    {
+      "id": 220,
+      "text": "take",
+      "start": 192.12,
+      "end": 192.98,
+      "sentence_id": 39
+    },
+    {
+      "id": 221,
+      "text": "tonight,",
+      "start": 193.02,
+      "end": 193.581,
+      "sentence_id": 39
+    },
+    {
+      "id": 222,
+      "text": "and",
+      "start": 194.321,
+      "end": 194.401,
+      "sentence_id": 39
+    },
+    {
+      "id": 223,
+      "text": "die",
+      "start": 194.481,
+      "end": 194.882,
+      "sentence_id": 39
+    },
+    {
+      "id": 224,
+      "text": "on",
+      "start": 195.042,
+      "end": 195.142,
+      "sentence_id": 39
+    },
+    {
+      "id": 225,
+      "text": "this",
+      "start": 195.162,
+      "end": 195.522,
+      "sentence_id": 39
+    },
+    {
+      "id": 226,
+      "text": "sail",
+      "start": 195.642,
+      "end": 196.483,
+      "sentence_id": 39
+    },
+    {
+      "id": 227,
+      "text": "Always,",
+      "start": 201.738,
+      "end": 206.225,
+      "sentence_id": 40
+    },
+    {
+      "id": 228,
+      "text": "I",
+      "start": 207.447,
+      "end": 207.627,
+      "sentence_id": 40
+    },
+    {
+      "id": 229,
+      "text": "always",
+      "start": 207.848,
+      "end": 209.771,
+      "sentence_id": 40
+    },
+    {
+      "id": 230,
+      "text": "will.",
+      "start": 211.794,
+      "end": 212.435,
+      "sentence_id": 40
+    }
+  ]
+}
